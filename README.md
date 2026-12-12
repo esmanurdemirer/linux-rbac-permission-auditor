@@ -1,5 +1,5 @@
-# linux-rbac-permission-auditor
-# 🛡️ Linux RBAC & File System Permission Auditor
+
+# Linux RBAC & File System Permission Auditor
 
 ![Bash](https://img.shields.io/badge/Language-Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
 ![Platform](https://img.shields.io/badge/Platform-Linux%20(Ubuntu%2FDebian)-E95420?style=flat-square&logo=ubuntu&logoColor=white)
@@ -12,7 +12,7 @@ Originally developed for an Operating Systems Security module, this utility prov
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
 * **Automated RBAC Provisioning:** Creates segregated system roles (`sistem_uzmani`, `yazilimci_user`, `denetci_user`) and security groups (`sistem_yoneticileri`, `yazilim_ekibi`) with restricted shells (`/usr/sbin/nologin`).
 * **Idempotent Policy Enforcement:** Compares current file/directory octal permissions and ownership (`stat`) against security baselines before applying `chmod` or `chown`, avoiding redundant operations.
@@ -23,7 +23,7 @@ Originally developed for an Operating Systems Security module, this utility prov
 
 ---
 
-## 🏗️ Security Policy Architecture
+## Security Policy Architecture
 
 The script enforces the following access control matrix inside an isolated `/srv` workspace:
 
@@ -40,7 +40,7 @@ The script enforces the following access control matrix inside an isolated `/srv
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Prerequisites
 * Linux distribution (tested on Ubuntu 22.04 / 24.04+)
